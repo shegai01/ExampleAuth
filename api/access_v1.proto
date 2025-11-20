@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package access_v1;
+
+import "google/protobuf/empty.proto";
+
+option go_package = "github.com/shegai01/access_v1;access_v1";
+
+service AccessV1{
+    rpc Chec(CheckRequest) returns (google.protobuf.Empty);
+}
+
+message CheckRequest{
+    string endpoint_address = 1;
+}
+
+ 
